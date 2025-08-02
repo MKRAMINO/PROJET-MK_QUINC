@@ -1,0 +1,12 @@
+# requirements.txt (Version optimisée pour le déploiement)
+
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+sqlalchemy==2.0.30
+pydantic==2.7.1
+python-jose[cryptography]==3.3.0  # [cryptography] est important
+passlib[bcrypt]==1.7.4
+PyJWT==2.8.0
+streamlit==1.35.0
+python-dateutil==2.9.0.post0
+pandas
